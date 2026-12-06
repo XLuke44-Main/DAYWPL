@@ -1,0 +1,19 @@
+Copyright © <YEAR> <COPYRIGHT HOLDER>
+
+Do Anything You Want Public License
+
+In this License, “Software” means the software to which this License is applied, in any form and including any part of it. “Copyright Holder” means the person or persons, or entity or entities, identified in the copyright notice above.
+
+The Copyright Holder grants to everyone a worldwide, royalty-free, irrevocable, non-exclusive and unrestricted licence to use, reproduce, copy, modify, adapt, merge, publish, distribute, sublicense, sell, and otherwise deal with the Software, in whole or in part, for any purpose and by any means.
+
+To the extent that the Copyright Holder owns or controls patent rights that would otherwise be infringed by exercising any permission granted under this License, the Copyright Holder grants to everyone a worldwide, royalty-free, irrevocable and non-exclusive licence under those patent rights to make, have made, use, offer to sell, sell, import, and otherwise deal with the Software and any work incorporating, based on, or derived from the Software, for any purpose, including the right to sublicense those patent permissions.
+
+The permissions granted by this License are unconditional. No person is required by this License to pay any fee or royalty, provide attribution, retain or reproduce any copyright or licence notice, disclose or provide source code, publish or disclose modifications, or distribute any modified, adapted, combined or derivative work under this License or under any reciprocal licensing terms.
+
+To the fullest extent permitted by applicable law, the Copyright Holder irrevocably waives, and agrees not to assert, any moral rights that the Copyright Holder holds in the Software, including any rights of attribution and integrity.
+
+The Copyright Holder provides the Software “AS IS” and “AS AVAILABLE” and makes no representations or warranties of any kind, whether express, implied or statutory. To the fullest extent permitted by applicable law, the Copyright Holder disclaims all warranties and conditions, including any implied warranties or conditions of merchantability, satisfactory quality, fitness for a particular purpose, title, non-infringement, accuracy, completeness, availability, security, and absence of defects, whether known or unknown.
+
+To the fullest extent permitted by applicable law, the Copyright Holder shall not be liable for any direct, indirect, incidental, special, exemplary, punitive or consequential damages, or for any loss of profits, revenue, business, goodwill, data or use, arising out of or in connection with the Software or any use of, inability to use, reproduction, modification, distribution, sale or other dealing with the Software, whether in contract, tort (including negligence), strict liability or otherwise, even if the Copyright Holder has been advised of the possibility of such damages.
+
+Nothing in this License excludes or limits any liability to the extent that such exclusion or limitation is prohibited by applicable law.
